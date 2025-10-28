@@ -85,6 +85,7 @@ Library-Management-System/
 ```bash
 git clone https://github.com/Arissuwu/LMS.git
 
+```
 
 or just download the zip file and extract it.
 
@@ -92,8 +93,10 @@ or just download the zip file and extract it.
 
 Go to the backend folder and install all Node.js dependencies:
 
+```bash
 cd backend
 npm install
+```
 
 🗄️ 3. Setup the Database (MySQL)
 
@@ -101,39 +104,41 @@ Open XAMPP / MySQL Workbench / phpMyAdmin
 
 Create a new database named:
 
+```bash
 library_db
-
+```
 
 Update the .env file inside the backend folder with your credentials:
 
+```bash
 DB_HOST=localhost
 DB_USER=root
 DB_PASS=
 DB_NAME=library_db
 JWT_SECRET=your_secret_key
 PORT=5000
-
+```
 
 (You can leave DB_PASS empty if you have no MySQL password.)
 
 ▶️ 4. Start the Backend Server
 
 Run the Node.js server:
-
+```bash
 node app.js
-
+```
 
 or use nodemon for auto-reload:
-
+```bash
 npx nodemon app.js
-
+```
 
 🌐 5. Access the App
 
 Once the server is running, open:
-
+```bash
 http://localhost:5000
-
+```
 
 The frontend and backend are fully integrated — you can directly log in, register, or access dashboards.
 
